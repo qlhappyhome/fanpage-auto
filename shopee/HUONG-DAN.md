@@ -4,6 +4,7 @@ Tác vụ tự động đọc file này mỗi lần chạy. Muốn đổi cách 
 
 ## Lịch
 - **Mỗi ngày 1 bài.** Tác vụ chạy **19h45** → Zapier đăng lên page khoảng 20h–20h15 (giờ giới trẻ lướt mạng nhiều).
+- Nếu `items.json` đã có bài mang ngày hôm nay (mã bài bắt đầu bằng YYYYMMDD của hôm nay) thì **không soạn thêm**, dừng lại và báo "hôm nay đã có bài".
 
 ## Đối tượng & tinh thần
 - Giới trẻ (Gen Z, sinh viên, người mới đi làm). Bài **vắn tắt, hợp xu hướng, năng lượng tích cực, cuốn hút**.
