@@ -4,7 +4,7 @@ Tác vụ tự động đọc file này mỗi lần chạy. Muốn đổi cách 
 
 ## Lịch
 - **6h45**: bài buổi sáng → lên page khoảng 7h–7h15.
-- **18h45**: bài buổi tối → lên page khoảng 19h–19h15.
+- **19h15**: bài buổi tối → lên page khoảng 19h30–19h45 (đợi báo chính thống đăng đủ kết quả kỳ quay).
 - Mega 6/45 quay thứ 4, 6, Chủ nhật; Power 6/55 quay thứ 3, 5, 7; quay lúc 18h, kết quả thường có sau 18h30. Luôn kiểm tra lại lịch trên vietlott.vn.
 
 ## Nội dung
