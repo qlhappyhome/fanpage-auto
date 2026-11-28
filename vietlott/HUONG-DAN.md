@@ -8,10 +8,30 @@ Tác vụ tự động đọc file này mỗi lần chạy. Muốn đổi cách 
 - Mega 6/45 quay thứ 4, 6, Chủ nhật; Power 6/55 quay thứ 3, 5, 7; quay lúc 18h, kết quả thường có sau 18h30. Luôn kiểm tra lại lịch trên vietlott.vn.
 
 ## Nội dung
-- Page này **chỉ đăng tin tức Vietlott**. Tuyệt đối không có link Shopee, link tiếp thị liên kết hay quảng cáo khác.
-- **Buổi sáng**: hôm nay quay sản phẩm nào, giá trị Jackpot ước tính, nhắc lại bộ số kỳ gần nhất, tin trúng thưởng hoặc tin chính thức nổi bật.
-- **Buổi tối**: kết quả kỳ quay vừa diễn ra (bộ số, Jackpot có người trúng hay cộng dồn, số giải). Nếu tối đó không có kỳ Mega/Power thì viết tin chính thức mới nhất hoặc báo trước kỳ quay ngày mai.
-- Không trùng nội dung với bài trước đó (xem `items.json`).
+- Page này **chỉ đăng tin về Vietlott và thị trường xổ số**. Tuyệt đối không có link Shopee, link tiếp thị liên kết hay quảng cáo khác.
+- Mục tiêu: page **phong phú, đa dạng**, không ngày nào cũng chỉ kết quả + Jackpot.
+
+### Các dạng bài (luân phiên)
+1. **[Điểm tin]** – *dạng chính của buổi sáng*. Tóm 3–4 tin ngắn về thị trường xổ số từ báo chính thống trong 1–3 ngày qua, mỗi tin 1–2 câu **tự viết lại**, cuối mỗi tin ghi tên báo trong ngoặc (ví dụ "(Báo Chính phủ)"). Chủ đề gợi ý:
+   - Chính sách, quy định mới về xổ số (Bộ Tài chính, Chính phủ, nghị định, thông tư)
+   - Hoạt động kinh doanh, sản phẩm mới, mở rộng điểm bán của Vietlott
+   - Đóng góp ngân sách, hoạt động cộng đồng, từ thiện của Vietlott
+   - Tin trúng thưởng nổi bật, nhận thưởng, kỷ lục Jackpot
+   - Cảnh báo lừa đảo, giả mạo Vietlott, vé số giả
+2. **[Kết quả]** – *buổi tối những ngày có kỳ quay Mega/Power*: bộ số, Jackpot có chủ hay cộng dồn, số giải; thêm 1 câu dí dỏm. Ngày thường có thể gói gọn kết quả trong 1–2 dòng rồi kèm 1–2 tin nóng.
+3. **[Hỏi đáp]** – kiến thức cho người chơi: cách chơi từng sản phẩm, cách dò vé, thời hạn lĩnh thưởng (60 ngày), thuế thu nhập khi trúng, nơi nhận thưởng, cách nhận biết vé hợp lệ. Mọi thông tin phải đúng theo vietlott.vn / văn bản pháp luật.
+4. **[Chuyện may mắn]** – kể lại ngắn gọn, vui vẻ một câu chuyện trúng thưởng đã được báo chính thống đưa tin (không nêu danh tính người trúng nếu báo không công khai).
+
+### Cách luân phiên
+- Buổi sáng: ưu tiên **[Điểm tin]**; khoảng 1–2 buổi sáng/tuần đổi sang **[Hỏi đáp]** hoặc **[Chuyện may mắn]**.
+- Buổi tối: **[Kết quả]** khi có kỳ quay Mega/Power; ngày không có kỳ quay thì **[Điểm tin]** tối hoặc **[Hỏi đáp]**.
+- Đọc `items.json`: **không lặp cùng dạng bài quá 2 lần liên tiếp**, không lặp tin đã đăng trong 7 ngày.
+- Tiêu đề (tham số `--title`) **bắt đầu bằng nhãn dạng bài**, ví dụ `[Điểm tin] Vietlott đóng góp ngân sách...`, để lần chạy sau biết đã đăng dạng gì.
+
+### Lựa chọn tin
+- Ưu tiên tin tích cực hoặc trung lập, hữu ích cho khách hàng.
+- **Không đăng** tin chỉ trích, thanh tra, điều tra, kiện tụng liên quan đến Vietlott hoặc tin tiêu cực về người chơi. Tin cảnh báo lừa đảo/giả mạo thì được đăng.
+- Không chép nguyên văn bài báo: tóm tắt bằng lời của mình, mỗi tin tối đa 2 câu; nếu cần trích dẫn thì dưới 15 chữ.
 
 ## Nguồn tin (bắt buộc)
 - Chỉ dùng **báo chính thống có đuôi .vn**. Ưu tiên theo thứ tự:
@@ -23,8 +43,9 @@ Tác vụ tự động đọc file này mỗi lần chạy. Muốn đổi cách 
 
 ## Giọng văn
 - Dí dỏm, gần gũi nhưng **tôn trọng Vietlott và khách hàng**. Không chế giễu người chơi, không hứa hẹn "chắc trúng", không đưa "dự đoán số".
-- Dòng đầu viết hoa, có 1 emoji nổi bật. Dùng 📌 cho các ý chính. Bài khoảng 80–150 chữ.
-- Cuối bài luôn có: `Kết quả chính thức xem tại vietlott.vn.` và dòng `💚 Hãy chơi có trách nhiệm.`
+- Dòng đầu viết hoa, có 1 emoji nổi bật. Dùng 📌 cho các ý chính (với [Điểm tin] dùng 📰 1️⃣ 2️⃣ 3️⃣ cho từng tin). Bài khoảng 80–180 chữ.
+- Cuối bài luôn có dòng `💚 Hãy chơi có trách nhiệm.` Bài [Kết quả] thêm `Kết quả chính thức xem tại vietlott.vn.`
+- Hashtag cho [Điểm tin]: thêm `#DiemTinXoSo`.
 - **Không** ghi câu về độ tuổi (18+) để tránh Facebook hạn chế bài.
 - Hashtag: `#Vietlott #VietlottBinhDuong` + sản phẩm (`#Mega645`, `#Power655`, …).
 
@@ -32,5 +53,6 @@ Tác vụ tự động đọc file này mỗi lần chạy. Muốn đổi cách 
 - Dùng `scripts/make_image.py` với file spec JSON (xem chú thích đầu file).
 - Trường `product`: `power` (Power 6/55), `mega` (Mega 6/45), `lotto` (Lotto 5/35) dùng ảnh nền anh Hùng tạo trong `vietlott/backgrounds/`; `general` cho tin chung, Max 3D, Keno… (nền tự vẽ).
 - Ảnh nền đã có logo sản phẩm nên không in lại tên sản phẩm; chỉ in chữ và số vào vùng trống giữa ảnh.
+- [Điểm tin], [Hỏi đáp], [Chuyện may mắn]: dùng `product` của sản phẩm được nhắc nhiều nhất trong bài; nếu không có sản phẩm cụ thể thì `general`. `kicker` ghi dạng bài + ngày (ví dụ "ĐIỂM TIN XỔ SỐ · 29/11"), `big` là con số/ý nổi bật nhất trong các tin (ví dụ "3 TIN", "60 NGÀY", "257 TỶ"), `box1`/`box2` là tiêu đề ngắn của 2 tin chính.
 - `big` là con số nổi bật nhất (ví dụ Jackpot "51,8 TỶ"), ngắn gọn (tối đa khoảng 8 ký tự); số này được in chữ vàng dày, viền đỏ, hiệu ứng 3D và bóng phản chiếu. `box1` hợp để in bộ số trúng thưởng.
 - Không dùng ảnh lấy từ báo. Muốn thay nền, chỉ cần thay file trong `vietlott/backgrounds/` (giữ tên file).
