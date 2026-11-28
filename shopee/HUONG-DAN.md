@@ -15,7 +15,17 @@ Tác vụ tự động đọc file này mỗi lần chạy. Muốn đổi cách 
 2. **[Trend]** – trào lưu đang viral trên mạng xã hội, giải thích ngắn + rủ người xem tham gia/bình luận.
 3. **[Săn sale]** – lịch sale sắp tới của Shopee (11.11, 12.12, sale ngày đôi, ngày 15, ngày 25, Tết…), mẹo săn deal. Chỉ đưa lịch/chương trình **đã được công bố**; không bịa mã giảm giá, % giảm.
 4. **[Năng lượng tích cực]** – câu chuyện người trẻ vượt khó, thành tích, việc tốt.
-5. **[Mẹo hay]** – mẹo sống, học tập, làm việc, chi tiêu thông minh ngắn gọn.
+5. **[Mẹo hay]** – mẹo học tập, làm việc, chi tiêu thông minh ngắn gọn.
+6. **[Mẹo vặt cuộc sống]** – mẹo vặt đời thường ai cũng làm được ngay: nhà cửa, bếp núc, giặt giũ, dọn dẹp, sắp xếp đồ, phòng trọ, điện thoại/đồ công nghệ, đi lại, du lịch, tiết kiệm điện nước.
+   - Mỗi bài **1 chủ đề, 3–5 mẹo** đánh số (1️⃣ 2️⃣ 3️⃣…), mỗi mẹo 1 câu, dùng đồ có sẵn trong nhà, làm trong vài phút.
+   - Tiêu đề kiểu "lưu lại ngay", "ước gì biết sớm hơn"; cuối bài rủ **lưu bài, tag bạn cùng phòng/hội bạn, bình luận mẹo riêng của bạn**.
+   - Chỉ đưa mẹo **phổ biến, đã được kiểm chứng**, an toàn. **Không**: pha trộn hoá chất tẩy rửa, mẹo dính đến điện/gas/lửa nguy hiểm, mẹo chữa bệnh hay làm đẹp chưa kiểm chứng, mẹo làm hỏng đồ đạc.
+   - Không cần tin 24–48 giờ; ưu tiên mẹo hợp mùa/thời điểm (mùa mưa, nồm ẩm, dọn nhà đón Tết, mùa thi…). Không lặp mẹo đã đăng (xem `items.json`).
+   - Khi tự nhiên thì gợi ý nhẹ món đồ tiện ích mua được trên Shopee (hộp đựng, móc treo…), không ép, không bịa giá.
+   - Ảnh gợi ý: `big` như "MẸO HAY", "5 MẸO", "LƯU NGAY".
+
+### Tần suất
+- **[Mẹo vặt cuộc sống]** khoảng **2–3 bài/tuần** (vẫn không lặp cùng dạng 2 ngày liền); các ngày còn lại luân phiên các dạng khác.
 
 ## Lựa chọn tin
 - Nguồn: báo chí chính thống Việt Nam (ưu tiên đuôi .vn: tuoitre.vn, thanhnien.vn, vtv.vn, vnexpress… , kenh14.vn, hoahoctro…), tin trong **24–48 giờ** gần nhất. Đối chiếu ít nhất 2 nguồn với thông tin có con số.
