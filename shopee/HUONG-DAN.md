@@ -24,8 +24,11 @@ Tác vụ tự động đọc file này mỗi lần chạy. Muốn đổi cách 
    - Khi tự nhiên thì gợi ý nhẹ món đồ tiện ích mua được trên Shopee (hộp đựng, móc treo…), không ép, không bịa giá.
    - Ảnh gợi ý: `big` như "MẸO HAY", "5 MẸO", "LƯU NGAY".
 
+7. **[Content cột]** – câu đùa "cột" kiểu bẻ lái, lật ngược kỳ vọng: mở đầu nghe như câu triết lý/truyền cảm hứng rồi kết bất ngờ. Ví dụ mẫu anh Hùng thích: *"Những đứa trẻ không có ô, bắt buộc trong cơn mưa phải nỗ lực mà chạy zô quán nhậu."* Lâu lâu mới đăng (khoảng 1–2 lần/tuần, không 2 ngày liền). Không cần tìm tin; tự sáng tác, không chép câu đùa có sẵn trên mạng. Được phép ngắn hơn 50 chữ (1–3 câu cột + 1 câu rủ tương tác + hashtag). Có thể móc sang chuyện săn sale, ví tiền, giỏ hàng cho hợp page. Vẫn giữ hài tử tế như phần Giọng văn; không lấy rượu bia làm trọng tâm mọi lần.
+
 ### Tần suất
 - **[Mẹo vặt cuộc sống]** khoảng **2–3 bài/tuần** (vẫn không lặp cùng dạng 2 ngày liền); các ngày còn lại luân phiên các dạng khác.
+- **[Content cột]** khoảng **1–2 bài/tuần**, không 2 ngày liền.
 
 ## Lựa chọn tin
 - Nguồn: báo chí chính thống Việt Nam (ưu tiên đuôi .vn: tuoitre.vn, thanhnien.vn, vtv.vn, vnexpress… , kenh14.vn, hoahoctro…), tin trong **24–48 giờ** gần nhất. Đối chiếu ít nhất 2 nguồn với thông tin có con số.
