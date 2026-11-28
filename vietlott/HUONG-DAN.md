@@ -50,9 +50,14 @@ Tác vụ tự động đọc file này mỗi lần chạy. Muốn đổi cách 
 - Hashtag: `#Vietlott #VietlottBinhDuong` + sản phẩm (`#Mega645`, `#Power655`, …).
 
 ## Ảnh
-- Dùng `scripts/make_image.py` với file spec JSON (xem chú thích đầu file).
-- Trường `product`: `power` (Power 6/55), `mega` (Mega 6/45), `lotto` (Lotto 5/35) dùng ảnh nền anh Hùng tạo trong `vietlott/backgrounds/`; `general` cho tin chung, Max 3D, Keno… (nền tự vẽ).
-- Ảnh nền đã có logo sản phẩm nên không in lại tên sản phẩm; chỉ in chữ và số vào vùng trống giữa ảnh.
-- [Điểm tin], [Hỏi đáp], [Chuyện may mắn]: dùng `product` của sản phẩm được nhắc nhiều nhất trong bài; nếu không có sản phẩm cụ thể thì `general`. `kicker` ghi dạng bài + ngày (ví dụ "ĐIỂM TIN XỔ SỐ · 29/11"), `big` là con số/ý nổi bật nhất trong các tin (ví dụ "3 TIN", "60 NGÀY", "257 TỶ"), `box1`/`box2` là tiêu đề ngắn của 2 tin chính.
-- `big` là con số nổi bật nhất (ví dụ Jackpot "51,8 TỶ"), ngắn gọn (tối đa khoảng 8 ký tự); số này được in chữ vàng dày, viền đỏ, hiệu ứng 3D và bóng phản chiếu. `box1` hợp để in bộ số trúng thưởng.
+- Dùng `scripts/make_image.py` với file spec JSON (đọc chú thích đầu file để biết đủ các trường).
+- `product` chọn ảnh nền: `power`, `mega`, `lotto` (nền anh Hùng tạo trong `vietlott/backgrounds/`, đã có logo nên không in lại tên sản phẩm) hoặc `general` (phần sóng màu không logo, dùng cho tin chung; có thể chọn `general_bg`: power/mega/lotto để đổi màu).
+- `style` chọn bố cục – **phải thay đổi, tránh lối mòn**:
+  - `balls`: hàng bóng xổ số 3D in bộ số (`balls`, `special`) – hợp bài [Kết quả].
+  - `burst`: ruy băng + tia sáng vàng + kim tuyến sau số tiền 3D – hợp Jackpot lớn, tin trúng thưởng, [Chuyện may mắn].
+  - `news`: ruy băng tiêu đề + 3–4 thẻ tin đánh số (`title`, `items`) – hợp [Điểm tin], [Hỏi đáp].
+  - `classic`: khối chữ giữa ảnh, số vàng 3D có bóng phản chiếu.
+- **Không dùng cùng một style 2 bài liên tiếp** khi có thể (xem tiêu đề/ghi chú bài trước trong `items.json`); thay đổi cả `general_bg`, câu chữ trên ruy băng, cách chọn con số nổi bật cho sinh động.
+- `big` là con số nổi bật nhất (ví dụ "51,8 TỶ", "3 TIN", "60 NGÀY"), tối đa khoảng 8 ký tự; in chữ vàng dày, viền đỏ, hiệu ứng 3D.
+- Luôn mở ảnh ra xem lại: chữ không tràn, không đè logo/bóng, số khớp với bài.
 - Không dùng ảnh lấy từ báo. Muốn thay nền, chỉ cần thay file trong `vietlott/backgrounds/` (giữ tên file).
