@@ -1,19 +1,23 @@
-"""Vẽ ảnh bài đăng 1080x1080 theo mẫu Vietlott Bình Dương.
+"""Vẽ ảnh bài đăng cho fanpage Vietlott Bình Dương.
 
 Dùng:  python3 scripts/make_image.py spec.json out.jpg
 
-spec.json (mọi trường là chữ, để trống thì bỏ qua dòng đó):
+spec.json (mọi trường là chữ; để trống thì bỏ dòng đó):
 {
-  "kicker":  "TỐI NAY · THỨ BẢY 28/11 · 18H",   # dòng nhỏ trên cùng
-  "title":   "POWER 6/55",                       # tên sản phẩm / chủ đề
-  "label":   "JACKPOT 1 HƠN",                    # dòng vàng trên số lớn
-  "big":     "51,8 TỶ",                          # số lớn (ngắn, <= 8 ký tự)
-  "unit":    "ĐỒNG",                             # đơn vị dưới số lớn
-  "box1":    "Mega 6/45 · Chủ nhật 29/11",       # ô viền: dòng đậm
-  "box2":    "Jackpot hơn 24 tỷ đồng",           # ô viền: dòng thường
-  "theme":   "red"                               # red | blue | green
+  "product": "power",                            # power | mega | lotto | general
+  "kicker":  "TỐI NAY · THỨ BẢY 28/11 · 18H",    # dòng nhỏ trên cùng
+  "label":   "JACKPOT 1 HƠN",                    # dòng trên số lớn
+  "big":     "51,8 TỶ",                          # số nổi bật (ngắn, <= 8 ký tự)
+  "unit":    "ĐỒNG",                             # dòng dưới số lớn
+  "box1":    "Bộ số kỳ #01429: 14 18 24 28 34 55 | 32",   # dòng phụ đậm
+  "box2":    "Mega 6/45 Chủ nhật 29/11 · Jackpot hơn 24 tỷ", # dòng phụ thường
+  "title":   "TIN VIETLOTT"                      # chỉ dùng cho product=general
 }
-Chân ảnh luôn là "Vietlott Bình Dương" và "Hãy chơi có trách nhiệm".
+
+- power / mega / lotto: dùng ảnh nền anh Hùng tạo (vietlott/backgrounds/*.jpg),
+  logo sản phẩm đã có sẵn trên nền nên không in tên sản phẩm.
+- general: nền tự vẽ (cho tin chung, Max 3D, Keno... chưa có ảnh nền riêng).
+Chân ảnh luôn có "Vietlott Bình Dương · Hãy chơi có trách nhiệm".
 Không có câu về độ tuổi (theo yêu cầu chủ page).
 """
 import json
@@ -23,70 +27,134 @@ import sys
 from PIL import Image, ImageDraw, ImageFont
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-FONT_DIR = os.path.join(HERE, "..", "fonts")
-BOLD = os.path.join(FONT_DIR, "DejaVuSans-Bold.ttf")
-REG = os.path.join(FONT_DIR, "DejaVuSans.ttf")
+REPO = os.path.join(HERE, "..")
+BOLD = os.path.join(REPO, "fonts", "DejaVuSans-Bold.ttf")
+REG = os.path.join(REPO, "fonts", "DejaVuSans.ttf")
+BG_DIR = os.path.join(REPO, "vietlott", "backgrounds")
 
-THEMES = {
-    "red": ((150, 18, 36), (18, 24, 60)),
-    "blue": ((14, 60, 150), (10, 18, 50)),
-    "green": ((10, 110, 70), (10, 30, 40)),
+# Vùng trống để in chữ (tỉ lệ theo khung ảnh) và màu chữ cho từng nền.
+LAYOUTS = {
+    "power": {
+        "bg": "power.jpg",
+        "area": (0.27, 0.07, 0.77, 0.84),   # x0, y0, x1, y1
+        "main": (150, 10, 22), "accent": (200, 25, 35), "soft": (90, 40, 40),
+        "footer_y": 0.86, "footer_color": (120, 20, 25), "footer_x": 0.52,
+    },
+    "mega": {
+        "bg": "mega.jpg",
+        "area": (0.24, 0.27, 0.76, 0.80),
+        "main": (12, 45, 120), "accent": (205, 20, 35), "soft": (30, 60, 110),
+        "footer_y": 0.895, "footer_color": (255, 255, 255), "footer_x": 0.60, "pill": (10, 40, 120, 190),
+    },
+    "lotto": {
+        "bg": "lotto.jpg",
+        "area": (0.24, 0.27, 0.76, 0.80),
+        "main": (10, 85, 35), "accent": (205, 20, 35), "soft": (25, 70, 40),
+        "footer_y": 0.895, "footer_color": (255, 255, 255), "footer_x": 0.58, "pill": (10, 80, 30, 190),
+    },
 }
-GOLD = (255, 204, 64)
-WHITE = (255, 255, 255)
-SOFT = (235, 225, 235)
-W = H = 1080
+FOOTER = "Vietlott Bình Dương  ·  Hãy chơi có trách nhiệm"
 
 
 def font(path, size):
-    return ImageFont.truetype(path, size)
+    return ImageFont.truetype(path, max(int(size), 12))
 
 
 def fit(d, text, path, size, max_w):
-    """Thu nhỏ cỡ chữ cho vừa bề ngang."""
-    while size > 20:
+    while size > 14:
         f = font(path, size)
         if d.textlength(text, font=f) <= max_w:
             return f
-        size -= 4
+        size -= 2
     return font(path, size)
 
 
-def center(d, text, y, f, fill):
+def draw_centered(d, cx, y, text, f, fill, shadow=None):
     w = d.textlength(text, font=f)
-    d.text(((W - w) / 2, y), text, font=f, fill=fill)
+    if shadow:
+        d.text((cx - w / 2 + 2, y + 2), text, font=f, fill=shadow)
+    d.text((cx - w / 2, y), text, font=f, fill=fill)
+
+
+def render_background(spec, out, cfg):
+    img = Image.open(os.path.join(BG_DIR, cfg["bg"])).convert("RGB")
+    W, H = img.size
+    d = ImageDraw.Draw(img)
+    x0, y0, x1, y1 = cfg["area"]
+    ax0, ay0, ax1, ay1 = x0 * W, y0 * H, x1 * W, y1 * H
+    cx, aw, ah = (ax0 + ax1) / 2, ax1 - ax0, ay1 - ay0
+
+    # Các dòng chữ: (khoá, font, tỉ lệ cỡ chữ theo chiều cao vùng, màu)
+    rows = [
+        ("kicker", BOLD, 0.075, cfg["soft"]),
+        ("label", BOLD, 0.10, cfg["main"]),
+        ("big", BOLD, 0.30, cfg["accent"]),
+        ("unit", BOLD, 0.085, cfg["main"]),
+        ("box1", BOLD, 0.075, cfg["main"]),
+        ("box2", REG, 0.068, cfg["soft"]),
+    ]
+    items = []
+    for key, path, ratio, color in rows:
+        text = (spec.get(key) or "").strip()
+        if text:
+            f = fit(d, text, path, ah * ratio, aw)
+            bbox = d.textbbox((0, 0), text, font=f)
+            items.append((text, f, color, bbox[3] - bbox[1], bbox[1], key))
+    gap = ah * 0.035
+    total = sum(item[3] for item in items) + gap * (len(items) - 1)
+    y = ay0 + max((ah - total) / 2, 0)
+    for text, f, color, h, top, key in items:
+        shadow = (255, 255, 255) if key == "big" else None
+        draw_centered(d, cx, y - top, text, f, color, shadow)
+        y += h + gap
+
+    ff = fit(d, FOOTER, BOLD, H * 0.04, W * 0.6)
+    fx, fy = W * cfg["footer_x"], H * cfg["footer_y"]
+    if cfg.get("pill"):
+        tw = d.textlength(FOOTER, font=ff)
+        bb = d.textbbox((0, 0), FOOTER, font=ff)
+        pad_x, pad_y = H * 0.03, H * 0.015
+        overlay = Image.new("RGBA", img.size, (0, 0, 0, 0))
+        od = ImageDraw.Draw(overlay)
+        od.rounded_rectangle([fx - tw / 2 - pad_x, fy + bb[1] - pad_y, fx + tw / 2 + pad_x, fy + bb[3] + pad_y],
+                             radius=H * 0.04, fill=cfg["pill"])
+        img = Image.alpha_composite(img.convert("RGBA"), overlay).convert("RGB")
+        d = ImageDraw.Draw(img)
+    draw_centered(d, fx, fy, FOOTER, ff, cfg["footer_color"])
+    img.save(out, quality=90)
+
+
+def render_general(spec, out):
+    W = H = 1080
+    gold, white, soft = (255, 204, 64), (255, 255, 255), (235, 225, 235)
+    top, bottom = (10, 110, 70), (10, 30, 40)
+    img = Image.new("RGB", (W, H))
+    d = ImageDraw.Draw(img)
+    for yy in range(H):
+        t = yy / H
+        d.line([(0, yy), (W, yy)], fill=tuple(int(a * (1 - t) + b * t) for a, b in zip(top, bottom)))
+    for x, yy, r in [(90, 120, 38), (990, 170, 30), (120, 930, 26), (980, 900, 40)]:
+        d.ellipse([x - r, yy - r, x + r, yy + r], outline=gold, width=4)
+    mw = W - 160
+    lines = [("kicker", BOLD, 40, soft, 95), ("title", BOLD, 90, white, 165), ("label", BOLD, 52, gold, 320),
+             ("big", BOLD, 190, gold, 385), ("unit", BOLD, 56, gold, 610), ("box1", BOLD, 40, white, 735),
+             ("box2", REG, 36, soft, 785)]
+    for key, path, size, color, yy in lines:
+        text = (spec.get(key) or "").strip()
+        if text:
+            draw_centered(d, W / 2, yy, text, fit(d, text, path, size, mw), color)
+    draw_centered(d, W / 2, 900, "Vietlott Bình Dương", font(BOLD, 44), white)
+    draw_centered(d, W / 2, 965, "Hãy chơi có trách nhiệm", font(REG, 32), soft)
+    img.save(out, quality=90)
 
 
 def render(spec, out):
-    top, bottom = THEMES.get(spec.get("theme", "red"), THEMES["red"])
-    img = Image.new("RGB", (W, H))
-    d = ImageDraw.Draw(img)
-    for y in range(H):
-        t = y / H
-        d.line([(0, y), (W, y)], fill=tuple(int(a * (1 - t) + b * t) for a, b in zip(top, bottom)))
-    for x, y, r in [(90, 120, 38), (990, 170, 30), (120, 930, 26), (980, 900, 40), (860, 80, 18), (200, 60, 14)]:
-        d.ellipse([x - r, y - r, x + r, y + r], outline=GOLD, width=4)
-
-    maxw = W - 160
-    if spec.get("kicker"):
-        center(d, spec["kicker"], 95, fit(d, spec["kicker"], BOLD, 40, maxw), SOFT)
-    if spec.get("title"):
-        center(d, spec["title"], 165, fit(d, spec["title"], BOLD, 96, maxw), WHITE)
-    if spec.get("label"):
-        center(d, spec["label"], 320, fit(d, spec["label"], BOLD, 52, maxw), GOLD)
-    if spec.get("big"):
-        center(d, spec["big"], 385, fit(d, spec["big"], BOLD, 200, maxw), GOLD)
-    if spec.get("unit"):
-        center(d, spec["unit"], 610, fit(d, spec["unit"], BOLD, 56, maxw), GOLD)
-    if spec.get("box1") or spec.get("box2"):
-        d.rounded_rectangle([110, 715, 970, 835], radius=28, outline=WHITE, width=3)
-        if spec.get("box1"):
-            center(d, spec["box1"], 735, fit(d, spec["box1"], BOLD, 40, 820), WHITE)
-        if spec.get("box2"):
-            center(d, spec["box2"], 785, fit(d, spec["box2"], REG, 36, 820), SOFT)
-    center(d, "Vietlott Bình Dương", 885, font(BOLD, 44), WHITE)
-    center(d, "Hãy chơi có trách nhiệm", 960, font(REG, 32), SOFT)
-    img.save(out, quality=90)
+    product = (spec.get("product") or spec.get("theme") or "general").lower()
+    product = {"red": "power", "blue": "mega", "green": "general"}.get(product, product)
+    if product in LAYOUTS:
+        render_background(spec, out, LAYOUTS[product])
+    else:
+        render_general(spec, out)
 
 
 if __name__ == "__main__":
