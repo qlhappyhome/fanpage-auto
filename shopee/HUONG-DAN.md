@@ -23,6 +23,7 @@ Tác vụ tự động đọc file này mỗi lần chạy. Muốn đổi cách 
 - Không chép nguyên văn: tự viết lại, trích dẫn nếu cần thì dưới 15 chữ.
 
 ## Giọng văn & định dạng
+- **Giọng văn hài hước, vui vẻ, dí dỏm** là bắt buộc: chơi chữ, so sánh hóm hỉnh, tự trào nhẹ, bắt trend câu nói giới trẻ đang dùng; đọc xong thấy vui, muốn bình luận. Hài nhưng tử tế: không chế giễu ngoại hình, vùng miền, giới tính, nghề nghiệp hay bất kỳ ai; không dùng từ thô tục.
 - Dòng đầu VIẾT HOA, 1 emoji mở đầu. 50–120 chữ. Câu ngắn, ngôn ngữ trẻ, thân thiện, không teen code quá đà.
 - Dùng 📌 hoặc 💡 cho ý chính; kết bằng 1 câu hỏi/lời rủ tương tác (bình luận, tag bạn bè).
 - Hashtag: `#ShopeeCollect` + 2 hashtag theo chủ đề.
