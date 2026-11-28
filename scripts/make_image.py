@@ -26,10 +26,14 @@ import sys
 
 from PIL import Image, ImageDraw, ImageFont
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from big3d import black_font, render_big3d  # noqa: E402
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.join(HERE, "..")
 BOLD = os.path.join(REPO, "fonts", "DejaVuSans-Bold.ttf")
 REG = os.path.join(REPO, "fonts", "DejaVuSans.ttf")
+BLACK = os.path.join(REPO, "fonts", "Montserrat-Variable.ttf")  # chữ số Jackpot dày, hiệu ứng 3D
 BG_DIR = os.path.join(REPO, "vietlott", "backgrounds")
 
 # Vùng trống để in chữ (tỉ lệ theo khung ảnh) và màu chữ cho từng nền.
@@ -37,8 +41,9 @@ LAYOUTS = {
     # Power: nền xanh dương
     "power": {
         "bg": "power.jpg",
-        "area": (0.32, 0.33, 0.80, 0.82),   # x0, y0, x1, y1
+        "area": (0.33, 0.32, 0.76, 0.80),   # x0, y0, x1, y1
         "main": (12, 45, 120), "accent": (205, 20, 35), "soft": (30, 60, 110),
+        "outline3d": (150, 10, 20), "depth3d": (95, 5, 12),
         "footer_y": 0.905, "footer_color": (255, 255, 255), "footer_x": 0.50, "pill": (10, 40, 120, 200),
     },
     # Mega: nền đỏ
@@ -46,6 +51,7 @@ LAYOUTS = {
         "bg": "mega.jpg",
         "area": (0.20, 0.30, 0.76, 0.80),
         "main": (140, 10, 20), "accent": (200, 20, 30), "soft": (100, 35, 35),
+        "outline3d": (150, 10, 20), "depth3d": (95, 5, 12),
         "footer_y": 0.905, "footer_color": (255, 255, 255), "footer_x": 0.45, "pill": (130, 10, 20, 200),
     },
     # Lotto: nền xanh lá
@@ -53,6 +59,7 @@ LAYOUTS = {
         "bg": "lotto.jpg",
         "area": (0.22, 0.30, 0.78, 0.80),
         "main": (10, 85, 35), "accent": (205, 20, 35), "soft": (25, 70, 40),
+        "outline3d": (150, 10, 20), "depth3d": (95, 5, 12),
         "footer_y": 0.905, "footer_color": (255, 255, 255), "footer_x": 0.50, "pill": (10, 80, 30, 200),
     },
 }
@@ -99,7 +106,18 @@ def render_background(spec, out, cfg):
     items = []
     for key, path, ratio, color in rows:
         text = (spec.get(key) or "").strip()
-        if text:
+        if not text:
+            continue
+        if key == "big":
+            size = ah * 0.38
+            f = black_font(BLACK, size)
+            while d.textlength(text, font=f) + size * 0.25 > aw and size > 20:
+                size -= 4
+                f = black_font(BLACK, size)
+            bbox = d.textbbox((0, 0), text, font=f)
+            h = (bbox[3] - bbox[1]) * 1.22  # chừa chỗ cho chiều sâu 3D + bóng phản chiếu
+            items.append((text, size, color, h, bbox[1], key))
+        else:
             f = fit(d, text, path, ah * ratio, aw)
             bbox = d.textbbox((0, 0), text, font=f)
             items.append((text, f, color, bbox[3] - bbox[1], bbox[1], key))
@@ -107,8 +125,12 @@ def render_background(spec, out, cfg):
     total = sum(item[3] for item in items) + gap * (len(items) - 1)
     y = ay0 + max((ah - total) / 2, 0)
     for text, f, color, h, top, key in items:
-        shadow = (255, 255, 255) if key == "big" else None
-        draw_centered(d, cx, y - top, text, f, color, shadow)
+        if key == "big":
+            render_big3d(img, text, cx, y - top * 0.0, BLACK, f, aw,
+                         outline=cfg["outline3d"], depth_color=cfg["depth3d"])
+            d = ImageDraw.Draw(img)
+        else:
+            draw_centered(d, cx, y - top, text, f, color)
         y += h + gap
 
     ff = fit(d, FOOTER, BOLD, H * 0.04, W * 0.6)

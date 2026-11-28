@@ -32,5 +32,5 @@ Tác vụ tự động đọc file này mỗi lần chạy. Muốn đổi cách 
 - Dùng `scripts/make_image.py` với file spec JSON (xem chú thích đầu file).
 - Trường `product`: `power` (Power 6/55), `mega` (Mega 6/45), `lotto` (Lotto 5/35) dùng ảnh nền anh Hùng tạo trong `vietlott/backgrounds/`; `general` cho tin chung, Max 3D, Keno… (nền tự vẽ).
 - Ảnh nền đã có logo sản phẩm nên không in lại tên sản phẩm; chỉ in chữ và số vào vùng trống giữa ảnh.
-- `big` là con số nổi bật nhất (ví dụ Jackpot "51,8 TỶ"), ngắn gọn. `box1` hợp để in bộ số trúng thưởng.
+- `big` là con số nổi bật nhất (ví dụ Jackpot "51,8 TỶ"), ngắn gọn (tối đa khoảng 8 ký tự); số này được in chữ vàng dày, viền đỏ, hiệu ứng 3D và bóng phản chiếu. `box1` hợp để in bộ số trúng thưởng.
 - Không dùng ảnh lấy từ báo. Muốn thay nền, chỉ cần thay file trong `vietlott/backgrounds/` (giữ tên file).
