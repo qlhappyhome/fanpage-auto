@@ -22,7 +22,7 @@ def gradient(size, stops):
     return g.resize((w, h))
 
 def render_big3d(img, text, cx, top, font_path, size, max_w,
-                 outline=(120, 8, 18), depth_color=(90, 5, 12), reflect=True):
+                 outline=(120, 8, 18), depth_color=(90, 5, 12), reflect=True, stops=None):
     """Draw a thick, gold, extruded 3D number with gloss + reflection. Returns bottom y (incl. reflection)."""
     d = ImageDraw.Draw(img)
     while size > 20:
@@ -54,7 +54,7 @@ def render_big3d(img, text, cx, top, font_path, size, max_w,
     layer.paste(Image.new("RGBA", (W, H), outline + (255,)), (0, 0), mask(0, 0, stroke))
     # gold fill
     fill_mask = mask()
-    gold = gradient((W, H), [(0.0, (255, 250, 205)), (0.42, (255, 214, 70)), (0.55, (240, 160, 20)), (1.0, (255, 205, 60))])
+    gold = gradient((W, H), stops or [(0.0, (255, 250, 205)), (0.42, (255, 214, 70)), (0.55, (240, 160, 20)), (1.0, (255, 205, 60))])
     layer.paste(gold.convert("RGBA"), (0, 0), fill_mask)
     # gloss on upper part
     gloss = Image.new("L", (W, H), 0)
