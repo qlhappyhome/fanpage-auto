@@ -38,7 +38,8 @@ Tác vụ tự động đọc file này mỗi lần chạy. Muốn đổi cách 
   1. vietlott.vn, baochinhphu.vn, mof.gov.vn và các trang *.gov.vn
   2. Báo/đài nhà nước: nhandan.vn, vtv.vn, vov.vn, vtcnews.vn
   3. Báo chính thống khác đuôi .vn: thanhnien.vn, tuoitre.vn, …
-- Không dùng trang dò số, trang tổng hợp, hay trang không có đuôi .vn (kể cả vnexpress.net, baomoi.com).
+- **Ngoại lệ (anh Hùng duyệt 28/11/2026):** minhchinh.com được tính là **một** nguồn hợp lệ để đối chiếu *số liệu kết quả* (bộ số, kỳ quay, Jackpot, số người trúng) – ví dụ trang trực tiếp https://www.minhchinh.com/truc-tiep-xo-so-tu-chon-power-655.html. Vẫn phải khớp thêm ít nhất 1 nguồn hợp lệ khác; kiểm tra kỹ ngày/kỳ quay trên trang (tránh nhầm kỳ trước). Không ghi tên/link minhchinh.com trong bài; trong bài vẫn ghi "Kết quả chính thức xem tại vietlott.vn".
+- Ngoài ngoại lệ trên, không dùng trang dò số, trang tổng hợp, hay trang không có đuôi .vn (kể cả vnexpress.net, baomoi.com).
 - Mọi con số (bộ số, kỳ quay, giá trị giải, số người trúng) phải khớp **ít nhất 2 nguồn hợp lệ**. Nếu lệch, lấy theo vietlott.vn. Nếu không xác minh được thì **không đăng** bài đó.
 
 ## Giọng văn
