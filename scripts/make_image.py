@@ -41,7 +41,7 @@ LAYOUTS = {
     # Power: nền xanh dương
     "power": {
         "bg": "power.jpg",
-        "area": (0.33, 0.32, 0.76, 0.80),   # x0, y0, x1, y1
+        "area": (0.33, 0.30, 0.74, 0.77),   # x0, y0, x1, y1
         "main": (12, 45, 120), "accent": (205, 20, 35), "soft": (30, 60, 110),
         "outline3d": (150, 10, 20), "depth3d": (95, 5, 12),
         "footer_y": 0.905, "footer_color": (255, 255, 255), "footer_x": 0.50, "pill": (10, 40, 120, 200),
