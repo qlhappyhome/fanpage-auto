@@ -34,23 +34,26 @@ BG_DIR = os.path.join(REPO, "vietlott", "backgrounds")
 
 # Vùng trống để in chữ (tỉ lệ theo khung ảnh) và màu chữ cho từng nền.
 LAYOUTS = {
+    # Power: nền xanh dương
     "power": {
         "bg": "power.jpg",
-        "area": (0.27, 0.07, 0.77, 0.84),   # x0, y0, x1, y1
-        "main": (150, 10, 22), "accent": (200, 25, 35), "soft": (90, 40, 40),
-        "footer_y": 0.86, "footer_color": (120, 20, 25), "footer_x": 0.52,
+        "area": (0.32, 0.33, 0.80, 0.82),   # x0, y0, x1, y1
+        "main": (12, 45, 120), "accent": (205, 20, 35), "soft": (30, 60, 110),
+        "footer_y": 0.905, "footer_color": (255, 255, 255), "footer_x": 0.50, "pill": (10, 40, 120, 200),
     },
+    # Mega: nền đỏ
     "mega": {
         "bg": "mega.jpg",
-        "area": (0.24, 0.27, 0.76, 0.80),
-        "main": (12, 45, 120), "accent": (205, 20, 35), "soft": (30, 60, 110),
-        "footer_y": 0.895, "footer_color": (255, 255, 255), "footer_x": 0.60, "pill": (10, 40, 120, 190),
+        "area": (0.20, 0.30, 0.76, 0.80),
+        "main": (140, 10, 20), "accent": (200, 20, 30), "soft": (100, 35, 35),
+        "footer_y": 0.905, "footer_color": (255, 255, 255), "footer_x": 0.45, "pill": (130, 10, 20, 200),
     },
+    # Lotto: nền xanh lá
     "lotto": {
         "bg": "lotto.jpg",
-        "area": (0.24, 0.27, 0.76, 0.80),
+        "area": (0.22, 0.30, 0.78, 0.80),
         "main": (10, 85, 35), "accent": (205, 20, 35), "soft": (25, 70, 40),
-        "footer_y": 0.895, "footer_color": (255, 255, 255), "footer_x": 0.58, "pill": (10, 80, 30, 190),
+        "footer_y": 0.905, "footer_color": (255, 255, 255), "footer_x": 0.50, "pill": (10, 80, 30, 200),
     },
 }
 FOOTER = "Vietlott Bình Dương  ·  Hãy chơi có trách nhiệm"
