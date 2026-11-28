@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>Shopee Collect</title>
+<link>https://raw.githubusercontent.com/qlhappyhome/fanpage-auto/main/shopee/feed.xml</link>
+<description>Xu hướng mua sắm Shopee cho fanpage Shopee Collect</description>
+<language>vi</language>
+<item>
+<title>[Năng lượng tích cực] Từ vùng cao đến giảng đường Ngoại thương</title>
+<link>https://github.com/qlhappyhome/fanpage-auto#shopee-20261128-2030</link>
+<guid isPermaLink="false">shopee-20261128-2030</guid>
+<pubDate>Sat, 28 Nov 2026 20:30:00 +0700</pubDate>
+<description>(đã hẹn giờ đăng qua Windsor 20h30 28/11)</description>
+</item>
+<item>
+<title>[Trend] Gen Z mặc Việt phục</title>
+<link>https://github.com/qlhappyhome/fanpage-auto#shopee-20261128-1800</link>
+<guid isPermaLink="false">shopee-20261128-1800</guid>
+<pubDate>Sat, 28 Nov 2026 18:00:00 +0700</pubDate>
+<description>(đã hẹn giờ đăng qua Windsor 18h 28/11)</description>
+</item>
+<item>
+<title>[Săn sale] Hụt deal Black Friday? Sắp có 12.12</title>
+<link>https://raw.githubusercontent.com/qlhappyhome/fanpage-auto/main/shopee/images/20261128-sale1212.jpg</link>
+<guid isPermaLink="false">shopee-20261128-1505</guid>
+<pubDate>Sat, 28 Nov 2026 15:05:00 +0700</pubDate>
+<description>(đã đăng thủ công 15h05 28/11)</description>
+<enclosure url="https://raw.githubusercontent.com/qlhappyhome/fanpage-auto/main/shopee/images/20261128-sale1212.jpg" type="image/jpeg" length="299397"/>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,35 @@
+# Hướng dẫn soạn bài – fanpage Shopee Collect
+
+Tác vụ tự động đọc file này mỗi lần chạy. Muốn đổi cách viết, sửa file này.
+
+## Lịch
+- **Mỗi ngày 1 bài.** Tác vụ chạy **19h45** → Zapier đăng lên page khoảng 20h–20h15 (giờ giới trẻ lướt mạng nhiều).
+
+## Đối tượng & tinh thần
+- Giới trẻ (Gen Z, sinh viên, người mới đi làm). Bài **vắn tắt, hợp xu hướng, năng lượng tích cực, cuốn hút**.
+- Shopee Collect là page về mua sắm/xu hướng, nên khi tự nhiên thì móc nối nhẹ sang chuyện mua sắm, săn sale – không ép.
+
+## Các dạng bài (luân phiên, không lặp cùng dạng 2 ngày liền)
+1. **[Tin hot]** – 1 sự kiện/tin nổi bật trong ngày mà giới trẻ quan tâm (thể thao, âm nhạc, công nghệ, văn hoá, sự kiện thành phố…).
+2. **[Trend]** – trào lưu đang viral trên mạng xã hội, giải thích ngắn + rủ người xem tham gia/bình luận.
+3. **[Săn sale]** – lịch sale sắp tới của Shopee (11.11, 12.12, sale ngày đôi, ngày 15, ngày 25, Tết…), mẹo săn deal. Chỉ đưa lịch/chương trình **đã được công bố**; không bịa mã giảm giá, % giảm.
+4. **[Năng lượng tích cực]** – câu chuyện người trẻ vượt khó, thành tích, việc tốt.
+5. **[Mẹo hay]** – mẹo sống, học tập, làm việc, chi tiêu thông minh ngắn gọn.
+
+## Lựa chọn tin
+- Nguồn: báo chí chính thống Việt Nam (ưu tiên đuôi .vn: tuoitre.vn, thanhnien.vn, vtv.vn, vnexpress… , kenh14.vn, hoahoctro…), tin trong **24–48 giờ** gần nhất. Đối chiếu ít nhất 2 nguồn với thông tin có con số.
+- **Không đăng**: tai nạn, bệnh tật, qua đời, tội phạm, thị phi/scandal người nổi tiếng, chính trị, tôn giáo, tin gây tranh cãi, nội dung người lớn, cờ bạc (kể cả xổ số – xổ số thuộc page Vietlott Bình Dương).
+- Không chép nguyên văn: tự viết lại, trích dẫn nếu cần thì dưới 15 chữ.
+
+## Giọng văn & định dạng
+- Dòng đầu VIẾT HOA, 1 emoji mở đầu. 50–120 chữ. Câu ngắn, ngôn ngữ trẻ, thân thiện, không teen code quá đà.
+- Dùng 📌 hoặc 💡 cho ý chính; kết bằng 1 câu hỏi/lời rủ tương tác (bình luận, tag bạn bè).
+- Hashtag: `#ShopeeCollect` + 2 hashtag theo chủ đề.
+- **Link Shopee / tiếp thị liên kết chỉ được đăng trên page này** (không bao giờ ở page Vietlott). Hiện chưa có quyền Shopee Affiliate Open API nên **chưa gắn link**; khi có sẽ cập nhật hướng dẫn.
+
+## Ảnh (không bắt buộc)
+- Có ảnh thì tốt, không có cũng được – ưu tiên bài chữ hay hơn ảnh xấu.
+- Dùng `scripts/make_shopee_image.py` (xem chú thích đầu file): `bg` là ảnh trong `shopee/backgrounds/` (ảnh anh Hùng cung cấp) hoặc `"gradient"` với `theme` cam / hong / tim / xanh. Đổi nền/màu giữa các ngày.
+- `big` là 1 chữ/số ngắn gây chú ý (ví dụ "12.12", "CHILL", "TOP 5"), tối đa ~7 ký tự.
+- **Không dùng ảnh lấy từ báo/mạng** (bản quyền, Facebook có thể giảm tiếp cận). Không dùng logo thương hiệu khác.
+- Luôn mở ảnh ra kiểm tra trước khi đăng.

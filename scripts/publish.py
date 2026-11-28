@@ -42,17 +42,20 @@ def build_feed(page, items):
         "<language>vi</language>",
     ]
     for it in items:
-        img_url = f"{RAW_BASE}/{page}/images/{it['image']}"
+        img_url = f"{RAW_BASE}/{page}/images/{it['image']}" if it.get("image") else None
+        # <link>: đường dẫn ảnh nếu có; bài chỉ có chữ thì trỏ về kho (Zapier sẽ đăng bài chữ)
+        link = img_url or f"https://github.com/qlhappyhome/fanpage-auto#{page}-{it['id']}"
         parts += [
             "<item>",
             f"<title>{escape(it['title'])}</title>",
-            f"<link>{img_url}</link>",
+            f"<link>{link}</link>",
             f"<guid isPermaLink=\"false\">{page}-{it['id']}</guid>",
             f"<pubDate>{it['pubDate']}</pubDate>",
             f"<description>{escape(it['caption'])}</description>",
-            f'<enclosure url="{img_url}" type="image/jpeg" length="{it["size"]}"/>',
-            "</item>",
         ]
+        if img_url:
+            parts.append(f'<enclosure url="{img_url}" type="image/jpeg" length="{it["size"]}"/>')
+        parts.append("</item>")
     parts += ["</channel>", "</rss>", ""]
     return "\n".join(parts)
 
@@ -62,7 +65,7 @@ def main():
     ap.add_argument("--page", required=True, choices=PAGES.keys())
     ap.add_argument("--title", required=True)
     ap.add_argument("--caption", required=True, help="đường dẫn file chữ chứa nội dung bài")
-    ap.add_argument("--image", required=True)
+    ap.add_argument("--image", help="ảnh đính kèm (không bắt buộc với Shopee Collect)")
     a = ap.parse_args()
 
     page_dir = os.path.join(REPO, a.page)
@@ -76,8 +79,10 @@ def main():
 
     now = dt.datetime.now(VN)
     pid = now.strftime("%Y%m%d-%H%M")
-    img_name = f"{pid}.jpg"
-    shutil.copyfile(a.image, os.path.join(img_dir, img_name))
+    img_name = None
+    if a.image:
+        img_name = f"{pid}.jpg"
+        shutil.copyfile(a.image, os.path.join(img_dir, img_name))
     with open(a.caption, encoding="utf-8") as fh:
         caption = fh.read().strip()
 
@@ -87,13 +92,13 @@ def main():
         "title": a.title.strip(),
         "caption": caption,
         "image": img_name,
-        "size": os.path.getsize(os.path.join(img_dir, img_name)),
+        "size": os.path.getsize(os.path.join(img_dir, img_name)) if img_name else 0,
         "pubDate": format_datetime(now),
     })
     items = items[:KEEP_ITEMS]
 
     # xoá ảnh cũ hơn KEEP_DAYS ngày và không còn trong feed
-    keep = {it["image"] for it in items}
+    keep = {it["image"] for it in items if it.get("image")}
     cutoff = now - dt.timedelta(days=KEEP_DAYS)
     for f in os.listdir(img_dir):
         p = os.path.join(img_dir, f)
@@ -104,7 +109,7 @@ def main():
         json.dump(items, fh, ensure_ascii=False, indent=2)
     with open(os.path.join(page_dir, "feed.xml"), "w", encoding="utf-8") as fh:
         fh.write(build_feed(a.page, items))
-    print("added", pid, "->", f"{RAW_BASE}/{a.page}/images/{img_name}")
+    print("added", pid, "->", f"{RAW_BASE}/{a.page}/images/{img_name}" if img_name else "(bài chỉ có chữ)")
 
 
 if __name__ == "__main__":
