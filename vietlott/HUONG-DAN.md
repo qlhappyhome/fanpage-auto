@@ -21,10 +21,20 @@ Tác vụ tự động đọc file này mỗi lần chạy. Muốn đổi cách 
 2. **[Kết quả]** – *buổi tối những ngày có kỳ quay Mega/Power*: bộ số, Jackpot có chủ hay cộng dồn, số giải; thêm 1 câu dí dỏm. Ngày thường có thể gói gọn kết quả trong 1–2 dòng rồi kèm 1–2 tin nóng.
 3. **[Hỏi đáp]** – kiến thức cho người chơi: cách chơi từng sản phẩm, cách dò vé, thời hạn lĩnh thưởng (60 ngày), thuế thu nhập khi trúng, nơi nhận thưởng, cách nhận biết vé hợp lệ. Mọi thông tin phải đúng theo vietlott.vn / văn bản pháp luật.
 4. **[Chuyện may mắn]** – kể lại ngắn gọn, vui vẻ một câu chuyện trúng thưởng đã được báo chính thống đưa tin (không nêu danh tính người trúng nếu báo không công khai).
+5. **[Vui mà thật]** – bài hài hước, sáng tạo (anh Hùng khuyến khích sáng tạo cao, 29/11/2026). Gợi ý:
+   - Tình huống "tự dưng trúng số": phản ứng, chuyện dở khóc dở cười, kể theo kiểu tiểu phẩm do mình tự nghĩ ra (ghi rõ là tình huống vui, không giả làm chuyện có thật).
+   - Cảnh trúng số trong các bộ phim nổi tiếng: tóm tắt bằng lời của mình 1–2 câu, ghi tên phim, không trích thoại dài (dưới 15 chữ), không dùng ảnh từ phim; chỉ nhắc chi tiết phim chắc chắn có thật.
+   - Chuyện giữ vé: vé đi giặt, vé kẹp sách quên, vé bị mèo cắn… kèm mẹo giữ vé thật.
+   - "Trúng rồi tiêu sao?": giữ bí mật, đeo mặt nạ khi nhận thưởng, nhờ tư vấn tài chính, trả nợ – tiết kiệm – lo gia đình trước khi mua sắm; viết vui nhưng lời khuyên phải nghiêm túc.
+6. **[Lời khuyên]** – mẹo chơi vui, chơi khỏe: đặt ngân sách cố định, coi vé số là niềm vui chứ không phải nguồn thu nhập, không vay mượn để mua, trượt nhiều thì nghỉ một thời gian cho thoải mái rồi quay lại khi vui. Luôn nói rõ **mỗi kỳ quay độc lập**: nghỉ hay mua liên tục đều không làm tăng hay giảm cơ hội trúng – nghỉ là để giữ ví và giữ vui. Không hứa "cách trúng", không "dự đoán số".
+7. **[Thế giới]** – so sánh Mega 6/45, Power 6/55 với xổ số nước ngoài: Powerball, Mega Millions (Mỹ), EuroMillions (châu Âu), Oz Lotto / Powerball Úc, Lotto 6/45 Hàn Quốc, Lotto Anh… So sánh xác suất trúng Jackpot, giá vé (quy ra đồng, ghi tỷ giá và ngày), Jackpot khởi điểm, số kỳ quay/năm, số lần Jackpot có chủ trong năm, kỷ lục Jackpot. Kết luận kiểu "ở Việt Nam dễ trúng hơn bao nhiêu lần" phải từ phép tính, không phóng đại.
+   - Xác suất Jackpot tự tính bằng tổ hợp và ghi cách tính. Tham khảo (kiểm tra lại thể lệ trước khi đăng): Mega 6/45 = 1/C(45,6) = 1/8.145.060; Power 6/55 Jackpot 1 = 1/C(55,6) = 1/28.989.675; Powerball Mỹ = 1/292.201.338 (khoảng 10 lần khó hơn Power 6/55, 36 lần khó hơn Mega 6/45); Mega Millions Mỹ (từ 4/2025) = 1/290.472.336; EuroMillions = 1/139.838.160; Oz Lotto Úc = 1/62.891.499; Lotto 6/45 Hàn Quốc = 1/8.145.060 (bằng đúng Mega 6/45 – chi tiết thú vị).
+   - "Thống kê một năm": tự đếm số kỳ quay và số lần Jackpot có chủ trong năm từ bảng kết quả (Việt Nam: minhchinh.com + 1 nguồn .vn hoặc tin tổng kết năm của Vietlott; nước ngoài: trang chính thức của nhà xổ số). Có thể thêm "kỳ vọng lý thuyết" = số vé bán / xác suất, nhưng ghi rõ là ước tính.
 
 ### Cách luân phiên
-- Buổi sáng: ưu tiên **[Điểm tin]**; khoảng 1–2 buổi sáng/tuần đổi sang **[Hỏi đáp]** hoặc **[Chuyện may mắn]**.
-- Buổi tối: **[Kết quả]** khi có kỳ quay Mega/Power; ngày không có kỳ quay thì **[Điểm tin]** tối hoặc **[Hỏi đáp]**.
+- Buổi sáng: **[Điểm tin]** khoảng 3 buổi/tuần; các buổi còn lại xoay vòng **[Hỏi đáp]**, **[Vui mà thật]**, **[Lời khuyên]**, **[Thế giới]**, **[Chuyện may mắn]**.
+- Buổi tối: **[Kết quả]** khi có kỳ quay Mega/Power (có thể thêm 1 câu so sánh vui, ví dụ Jackpot tối nay quy ra bao nhiêu vé Powerball); ngày không có kỳ quay hoặc phải đổi dạng bài thì ưu tiên **[Vui mà thật]**, **[Lời khuyên]**, **[Thế giới]**, **[Hỏi đáp]**.
+- Trong 7 ngày nên có ít nhất 1 bài [Thế giới] và 2 bài [Vui mà thật]/[Lời khuyên].
 - Đọc `items.json`: **không lặp cùng dạng bài quá 2 lần liên tiếp**, không lặp tin đã đăng trong 7 ngày.
 - Tiêu đề (tham số `--title`) **bắt đầu bằng nhãn dạng bài**, ví dụ `[Điểm tin] Vietlott đóng góp ngân sách...`, để lần chạy sau biết đã đăng dạng gì.
 
@@ -39,6 +49,8 @@ Tác vụ tự động đọc file này mỗi lần chạy. Muốn đổi cách 
   2. Báo/đài nhà nước: nhandan.vn, vtv.vn, vov.vn, vtcnews.vn
   3. Báo chính thống khác đuôi .vn: thanhnien.vn, tuoitre.vn, …
 - **Ngoại lệ (anh Hùng duyệt 28/11/2026):** minhchinh.com được tính là **một** nguồn hợp lệ để đối chiếu *số liệu kết quả* (bộ số, kỳ quay, Jackpot, số người trúng) – ví dụ trang trực tiếp https://www.minhchinh.com/truc-tiep-xo-so-tu-chon-power-655.html. Vẫn phải khớp thêm ít nhất 1 nguồn hợp lệ khác; kiểm tra kỹ ngày/kỳ quay trên trang (tránh nhầm kỳ trước). Không ghi tên/link minhchinh.com trong bài; trong bài vẫn ghi "Kết quả chính thức xem tại vietlott.vn".
+- **Ngoại lệ cho bài [Thế giới] (anh Hùng yêu cầu 29/11/2026):** thông tin về xổ số nước ngoài (thể lệ, giá vé, xác suất, kỳ quay, Jackpot) được lấy từ **trang chính thức của nhà xổ số đó** (ví dụ powerball.com, megamillions.com, trang xổ số bang Mỹ *.gov, euro-millions chính thức, thelott.com, dhlottery.co.kr, national-lottery.co.uk) hoặc báo .vn đưa tin; vẫn cần 2 nguồn khớp nhau, xác suất thì tính bằng tổ hợp. Tỷ giá lấy theo Vietcombank/NHNN, ghi ngày. Không đưa link các trang này vào bài.
+- Bài [Vui mà thật] tình huống tự nghĩ ra không cần nguồn, nhưng mọi con số, quy định, tên phim thật phải đúng.
 - Ngoài ngoại lệ trên, không dùng trang dò số, trang tổng hợp, hay trang không có đuôi .vn (kể cả vnexpress.net, baomoi.com).
 - Mọi con số (bộ số, kỳ quay, giá trị giải, số người trúng) phải khớp **ít nhất 2 nguồn hợp lệ**. Nếu lệch, lấy theo vietlott.vn. Nếu không xác minh được thì **không đăng** bài đó.
 
@@ -46,7 +58,7 @@ Tác vụ tự động đọc file này mỗi lần chạy. Muốn đổi cách 
 - Dí dỏm, gần gũi nhưng **tôn trọng Vietlott và khách hàng**. Không chế giễu người chơi, không hứa hẹn "chắc trúng", không đưa "dự đoán số".
 - Dòng đầu viết hoa, có 1 emoji nổi bật. Dùng 📌 cho các ý chính (với [Điểm tin] dùng 📰 1️⃣ 2️⃣ 3️⃣ cho từng tin). Bài khoảng 80–180 chữ.
 - Cuối bài luôn có dòng `💚 Hãy chơi có trách nhiệm.` Bài [Kết quả] thêm `Kết quả chính thức xem tại vietlott.vn.`
-- Hashtag cho [Điểm tin]: thêm `#DiemTinXoSo`.
+- Hashtag cho [Điểm tin]: thêm `#DiemTinXoSo`. [Thế giới]: thêm `#XoSoTheGioi`; [Vui mà thật]: `#VuiMaThat`; [Lời khuyên]: `#ChoiVuiChoiKhoe`.
 - **Không** ghi câu về độ tuổi (18+) để tránh Facebook hạn chế bài.
 - Hashtag: `#Vietlott #VietlottBinhDuong` + sản phẩm (`#Mega645`, `#Power655`, …).
 
