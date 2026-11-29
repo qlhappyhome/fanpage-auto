@@ -40,7 +40,12 @@ Tác vụ tự động đọc file này mỗi lần chạy. Muốn đổi cách 
 - Dòng đầu VIẾT HOA, 1 emoji mở đầu. 50–120 chữ. Câu ngắn, ngôn ngữ trẻ, thân thiện, không teen code quá đà.
 - Dùng 📌 hoặc 💡 cho ý chính; kết bằng 1 câu hỏi/lời rủ tương tác (bình luận, tag bạn bè).
 - Hashtag: `#ShopeeCollect` + 2 hashtag theo chủ đề.
-- **Link Shopee / tiếp thị liên kết chỉ được đăng trên page này** (không bao giờ ở page Vietlott). Hiện chưa có quyền Shopee Affiliate Open API nên **chưa gắn link**; khi có sẽ cập nhật hướng dẫn.
+- **Link Shopee / tiếp thị liên kết chỉ được đăng trên page này** (không bao giờ ở page Vietlott).
+- Shopee không cấp Open API, nên link lấy từ kho `shopee/links.json` do anh Hùng cung cấp (link dạng `s.shopee.vn/...`).
+  - Chỉ dùng link đã có `ten` và `gia`; tuyệt đối không đoán tên/giá sản phẩm.
+  - Khi bài hợp chủ đề (đặc biệt [Săn sale], [Mẹo hay], [Trend] có món đồ liên quan), gắn 1–2 sản phẩm phù hợp ở cuối bài, dạng: `👉 <tên ngắn> – <giá>: <link>`. Không ép sản phẩm vào bài không liên quan.
+  - Một link không dùng lại trong 7 ngày; dùng xong ghi ngày vào `da_dung` trong `links.json` (commit cùng bài).
+  - Bài có link phải có dòng `(Link tiếp thị liên kết – page nhận hoa hồng nhỏ khi bạn mua, giá không đổi 💛)`.
 
 ## Ảnh (không bắt buộc)
 - Có ảnh thì tốt, không có cũng được – ưu tiên bài chữ hay hơn ảnh xấu.
