@@ -44,7 +44,14 @@ Tác vụ tự động đọc file này mỗi lần chạy. Muốn đổi cách 
 - Shopee không cấp Open API, nên link lấy từ kho `shopee/links.json` do anh Hùng cung cấp (link dạng `s.shopee.vn/...`).
   - **Giai đoạn thử nghiệm (anh Hùng yêu cầu): bài nào cũng gắn 1 link** ở cuối bài để đo hiệu quả.
   - Link đã có `ten` và `gia`: gắn dạng `👉 <tên ngắn> – <giá>: <link>`, chọn món hợp chủ đề nếu được.
-  - Link chưa có tên/giá: gắn dạng chung, **không đoán, không mô tả sản phẩm**, ví dụ `🛍️ Deal hay hôm nay Shopee Collect chọn cho bạn: <link>` hoặc `🎁 Ghé xem món hot đang được săn: <link>`. Đổi câu dẫn mỗi ngày cho tự nhiên, vui vẻ.
+  - Link chưa có tên/giá: gắn dạng chung, **không đoán, không mô tả sản phẩm**.
+  - **Đoạn kết gửi link** (2–3 dòng cuối bài) theo tinh thần anh Hùng muốn: ấm áp, chân thành, như người bạn thấy món hay nên chia sẻ – mang điều tốt lành đến người đọc. Ví dụ (đổi lời mỗi ngày, không chép y nguyên):
+    - `💝 Hôm nay Shopee Collect thấy món này hay lắm, gửi tặng cả nhà tham khảo nè: <link>`
+    - `🎁 Món nhỏ xinh mình tìm được hôm nay, chia sẻ để bạn có thêm lựa chọn tốt: <link>`
+    - `🌷 Chúc bạn một ngày nhiều niềm vui – kèm một gợi ý mua sắm Shopee Collect chọn riêng cho bạn: <link>`
+    - `☀️ Cuối tuần thư thả, ghé xem món hay mình để dành cho bạn nhé: <link>`
+  - Có thể kèm lời chúc ngắn (sức khỏe, may mắn, ngày mới vui, cuối tuần an lành) cho hợp ngày.
+  - **Không khẳng định "giảm giá sâu", "rẻ nhất", % giảm hay chất lượng** khi chưa biết chắc sản phẩm và giá – có thể nói `nhớ xem giá & ưu đãi hôm nay nhé` để người đọc tự kiểm tra. Khi link đã có `ten`/`gia` thật thì mới nêu giá cụ thể.
   - Xoay vòng: ưu tiên link chưa dùng hoặc dùng lâu nhất.
   - Một link không dùng lại trong 7 ngày; dùng xong ghi ngày vào `da_dung` trong `links.json` (commit cùng bài).
   - Bài có link phải có dòng `(Link tiếp thị liên kết – page nhận hoa hồng nhỏ khi bạn mua, giá không đổi 💛)`.
