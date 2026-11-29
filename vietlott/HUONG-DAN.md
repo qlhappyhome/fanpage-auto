@@ -8,7 +8,7 @@ Tác vụ tự động đọc file này mỗi lần chạy. Muốn đổi cách 
 - Mega 6/45 quay thứ 4, 6, Chủ nhật; Power 6/55 quay thứ 3, 5, 7; quay lúc 18h, kết quả thường có sau 18h30. Luôn kiểm tra lại lịch trên vietlott.vn.
 
 ## Nội dung
-- Page này **chỉ đăng tin về Vietlott và thị trường xổ số**. Tuyệt đối không có link Shopee, link tiếp thị liên kết hay quảng cáo khác.
+- Page này **chỉ đăng tin về Vietlott và thị trường xổ số**. Tuyệt đối không có link Shopee, link tiếp thị liên kết hay quảng cáo khác (ngoại lệ duy nhất: link clip truyền thông chính thức của Vietlott ở mục bên dưới).
 - Mục tiêu: page **phong phú, đa dạng**, không ngày nào cũng chỉ kết quả + Jackpot.
 
 ### Các dạng bài (luân phiên)
@@ -37,6 +37,22 @@ Tác vụ tự động đọc file này mỗi lần chạy. Muốn đổi cách 
 - Trong 7 ngày nên có ít nhất 1 bài [Thế giới] và 2 bài [Vui mà thật]/[Lời khuyên].
 - Đọc `items.json`: **không lặp cùng dạng bài quá 2 lần liên tiếp**, không lặp tin đã đăng trong 7 ngày.
 - Tiêu đề (tham số `--title`) **bắt đầu bằng nhãn dạng bài**, ví dụ `[Điểm tin] Vietlott đóng góp ngân sách...`, để lần chạy sau biết đã đăng dạng gì.
+
+### Lan tỏa clip truyền thông Vietlott (anh Hùng duyệt 29/11/2026)
+- Vietlott nhờ các điểm bán chia sẻ clip Digital của KOL/KOC trong **chương trình truyền thông Quý IV/2026**. Đây là clip chính thức của Vietlott, **không** phải link tiếp thị liên kết hay quảng cáo bên ngoài, nên **được phép** đưa link vào bài (ngoại lệ duy nhất cho quy tắc "không link").
+- **Thỉnh thoảng**: khoảng 2–3 bài/tuần, tối đa 1 bài/ngày, không 2 bài liên tiếp. Mỗi bài chỉ gắn **1–2 link**, xoay vòng theo danh sách dưới đây (xem `items.json` để biết link nào đã dùng gần nhất, ưu tiên link lâu chưa dùng).
+- Cách lồng ghép: thêm cuối bài (trước dòng "💚 Hãy chơi có trách nhiệm.") một đoạn ngắn kiểu `🎬 Xem thêm cảm nhận của khách hàng về Vietlott: <link>` – hợp nhất với bài [Kết quả], bài Jackpot lớn, [Chuyện may mắn]. Không bịa nội dung clip (không mô tả chi tiết vì chưa xem được clip); chỉ giới thiệu chung là clip/cảm nhận khách hàng về Vietlott.
+- Clip **không** dùng làm nguồn số liệu; số liệu trong bài vẫn phải đối chiếu theo mục "Nguồn tin".
+- Hết Quý IV/2026 (sau 31/12/2026) thì ngừng dùng danh sách này, trừ khi anh Hùng cập nhật.
+- Danh sách link:
+  1. https://www.facebook.com/share/r/1F6EVPWt5t/
+  2. https://www.facebook.com/share/r/1E7fEgmL9L/
+  3. https://www.facebook.com/share/r/19wz5PqL1L/
+  4. https://www.facebook.com/share/r/19vv2bnXjg/
+  5. https://www.facebook.com/reel/1156108316904065
+  6. https://www.facebook.com/reel/1475521071338990
+  7. https://www.facebook.com/reel/1149111204705163
+  8. https://www.facebook.com/reel/1477921414312193
 
 ### Lựa chọn tin
 - Ưu tiên tin tích cực hoặc trung lập, hữu ích cho khách hàng.
