@@ -31,6 +31,9 @@ Tác vụ tự động đọc file này mỗi lần chạy. Muốn đổi cách 
    - **Không**: nội dung tình dục, chuyện phản bội/ngoại tình, chê bai giới tính, kiểu "alpha" thao túng, dạy mưu mẹo lợi dụng người khác.
    - Mỗi điều 1 câu ngắn dùng 1️⃣ 2️⃣…; cuối bài rủ bình luận số điều mình dính + tag bạn bè. Ảnh gợi ý: `big` "7 ĐIỀU", "5 LỖI".
    - Khoảng 1 bài/tuần, không 2 ngày liền.
+   - **Kiểu "nhử bình luận" (anh Hùng yêu cầu, học cách page tham khảo):** bài chính chỉ đăng **điều 1–2** (có thể kèm 1 dòng gây tò mò), cuối bài ghi `👉 Điều 3, 4, 5… mình để ở bình luận, vào xem ngay nhé!`. Các điều còn lại + 1 câu chốt viết vào file `shopee/binh-luan/<mã bài>.txt` và trường `binh_luan` trong `items.json`, để anh Hùng dán làm bình luận đầu tiên ngay sau khi bài lên (chưa có công cụ tự bình luận: Windsor/Zapier hiện không có thao tác tạo bình luận). Có thể chia mỗi điều thành 1 bình luận riêng (như page tham khảo) để kéo thêm tương tác.
+   - Link affiliate đặt ở **bài chính** (để đo được) hoặc ở bình luận cuối – ghi rõ vị trí vào `items.json` (`vi_tri_link`).
+   - Không dùng cách ép tương tác kiểu "bình luận/chia sẻ để nhận…" vì Facebook có thể giảm tiếp cận; chỉ mời xem tiếp ở bình luận một cách tự nhiên.
 
 ### Tần suất
 - **[Mẹo vặt cuộc sống]** khoảng **2–3 bài/tuần** (vẫn không lặp cùng dạng 2 ngày liền); các ngày còn lại luân phiên các dạng khác.
