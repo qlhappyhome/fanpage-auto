@@ -26,6 +26,12 @@ Tác vụ tự động đọc file này mỗi lần chạy. Muốn đổi cách 
 
 7. **[Content cột]** – câu đùa "cột" kiểu bẻ lái, lật ngược kỳ vọng: mở đầu nghe như câu triết lý/truyền cảm hứng rồi kết bất ngờ. Ví dụ mẫu anh Hùng thích: *"Những đứa trẻ không có ô, bắt buộc trong cơn mưa phải nỗ lực mà chạy zô quán nhậu."* Lâu lâu mới đăng (khoảng 1–2 lần/tuần, không 2 ngày liền). Không cần tìm tin; tự sáng tác, không chép câu đùa có sẵn trên mạng. Được phép ngắn hơn 50 chữ (1–3 câu cột + 1 câu rủ tương tác + hashtag). Có thể móc sang chuyện săn sale, ví tiền, giỏ hàng cho hợp page. Vẫn giữ hài tử tế như phần Giọng văn; không lấy rượu bia làm trọng tâm mọi lần.
 
+8. **[Quy tắc ngầm]** – bài dạng danh sách đánh số (5–8 điều) kiểu "quy tắc ngầm / dấu hiệu / bài học" cho cả nam và nữ, ý tưởng lấy từ page "Bàn Tròn Quý Ông" (chỉ lấy dạng bài, tự viết nội dung, không chép).
+   - Mục tiêu: giúp người trẻ **không dính lỗi cơ bản** về ứng xử (đúng giờ, nhắn tin, ăn uống, nghe người khác, mượn trả, cảm ơn/xin lỗi, nơi làm việc, hẹn hò lịch sự…), tinh thần tích cực, hài nhẹ.
+   - **Không**: nội dung tình dục, chuyện phản bội/ngoại tình, chê bai giới tính, kiểu "alpha" thao túng, dạy mưu mẹo lợi dụng người khác.
+   - Mỗi điều 1 câu ngắn dùng 1️⃣ 2️⃣…; cuối bài rủ bình luận số điều mình dính + tag bạn bè. Ảnh gợi ý: `big` "7 ĐIỀU", "5 LỖI".
+   - Khoảng 1 bài/tuần, không 2 ngày liền.
+
 ### Tần suất
 - **[Mẹo vặt cuộc sống]** khoảng **2–3 bài/tuần** (vẫn không lặp cùng dạng 2 ngày liền); các ngày còn lại luân phiên các dạng khác.
 - **[Content cột]** khoảng **1–2 bài/tuần**, không 2 ngày liền.
