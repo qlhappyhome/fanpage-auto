@@ -35,6 +35,10 @@ Tác vụ tự động đọc file này mỗi lần chạy. Muốn đổi cách 
    - Link affiliate đặt ở **bài chính** (để đo được) hoặc ở bình luận cuối – ghi rõ vị trí vào `items.json` (`vi_tri_link`).
    - Không dùng cách ép tương tác kiểu "bình luận/chia sẻ để nhận…" vì Facebook có thể giảm tiếp cận; chỉ mời xem tiếp ở bình luận một cách tự nhiên.
 
+9. **[Hè & biển]** – chủ đề hè, biển, đi chơi: mẹo chuẩn bị đồ đi biển, chống nắng, bảo quản điện thoại/đồ điện tử khi đi chơi, lịch trình nghỉ dưỡng tiết kiệm, tâm trạng "chill". Giọng hài, tích cực như các dạng khác; khi tự nhiên thì gợi ý nhẹ món tiện ích trên Shopee (túi chống nước, ô, kem chống nắng… không bịa giá/công dụng).
+   - Khoảng 1–2 bài/tuần, không 2 ngày liền. Không cần tìm tin 24–48 giờ; ưu tiên mẹo an toàn, phổ biến.
+   - **Không** dùng nội dung/ảnh gợi cảm, khoe thân, mô tả cơ thể phụ nữ; không dùng ảnh người từ mạng.
+
 ### Tần suất
 - **[Mẹo vặt cuộc sống]** khoảng **2–3 bài/tuần** (vẫn không lặp cùng dạng 2 ngày liền); các ngày còn lại luân phiên các dạng khác.
 - **[Content cột]** khoảng **1–2 bài/tuần**, không 2 ngày liền.
@@ -71,3 +75,8 @@ Tác vụ tự động đọc file này mỗi lần chạy. Muốn đổi cách 
 - `big` là 1 chữ/số ngắn gây chú ý (ví dụ "12.12", "CHILL", "TOP 5"), tối đa ~7 ký tự.
 - **Không dùng ảnh lấy từ báo/mạng** (bản quyền, Facebook có thể giảm tiếp cận). Không dùng logo thương hiệu khác.
 - Luôn mở ảnh ra kiểm tra trước khi đăng.
+
+### Ảnh nền do anh Hùng cung cấp (xoay vòng)
+- Anh Hùng bỏ ảnh tự tạo/tự chụp vào `shopee/backgrounds/`. Mỗi lần chạy, ưu tiên **ảnh nền chưa dùng hoặc dùng lâu nhất** (xem trường `image`/`bg` trong `items.json`), đặt `bg` là tên file ảnh, rồi mở ảnh ra kiểm tra chữ đọc rõ.
+- Ảnh có người: chỉ dùng ảnh **lành mạnh** (trang phục đi chơi bình thường, không gợi cảm, không khoe thân). Nếu ảnh không phù hợp thì bỏ qua và dùng nền khác hoặc gradient. Không dùng ảnh lấy từ báo/mạng.
+- Chủ đề **[Hè & biển]** nên ưu tiên ảnh nền biển/hè nếu có.
