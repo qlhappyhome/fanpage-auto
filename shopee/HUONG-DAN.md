@@ -80,3 +80,9 @@ Tác vụ tự động đọc file này mỗi lần chạy. Muốn đổi cách 
 - Anh Hùng bỏ ảnh tự tạo/tự chụp vào `shopee/backgrounds/`. Mỗi lần chạy, ưu tiên **ảnh nền chưa dùng hoặc dùng lâu nhất** (xem trường `image`/`bg` trong `items.json`), đặt `bg` là tên file ảnh, rồi mở ảnh ra kiểm tra chữ đọc rõ.
 - Ảnh có người: chỉ dùng ảnh **lành mạnh** (trang phục đi chơi bình thường, không gợi cảm, không khoe thân). Nếu ảnh không phù hợp thì bỏ qua và dùng nền khác hoặc gradient. Không dùng ảnh lấy từ báo/mạng.
 - Chủ đề **[Hè & biển]** nên ưu tiên ảnh nền biển/hè nếu có.
+
+### Tạo ảnh nền bằng Gemini (thử trước, lỗi thì dùng cách cũ)
+- Phiên chạy có Zapier thì thử: `inspect_zapier_actions` (selected_api `GoogleMakerSuiteCLIAPI`, tool_name `google_ai_studio_gemini_generate_image`), model `gemini-3.1-flash-image-preview`, apiVersion `v1beta`. Câu lệnh: ảnh dọc 4:5, chủ đề theo bài, **không chữ, không logo**, phần trên để trống cho chữ.
+- Người trong ảnh: chỉ nhóm bạn/gia đình mặc đồ đi chơi bình thường, chụp từ xa hoặc dáng lưng, lành mạnh. **Không** ảnh bikini/gợi cảm, không cận thân người, không người nổi tiếng.
+- Lưu ảnh nhận được vào `shopee/backgrounds/`, ghép chữ bằng script, mở ảnh kiểm tra. Nếu Gemini báo throttling/lỗi (đã gặp ngày 12/12, có thể do key chưa có hạn mức tạo ảnh) thì **thử tối đa 2 lần rồi bỏ**, dùng nền trong `shopee/backgrounds/` (vd `he-bien-ve.jpg`) hoặc gradient. Không để việc tạo ảnh làm lỡ bài.
+- Ghi vào cuối tin nhắn báo cáo: ảnh do Gemini hay nền có sẵn.
