@@ -29,3 +29,32 @@
 3. Mỗi tuần 1–2 Reel ngắn (mẹo vặt 15–20 giây, tự quay) có gắn sản phẩm.
 4. Thử 1 bài thật ngắn kiểu tâm sự/câu cột, so người xem với bài dài.
 5. Đo đơn hàng: gửi lượt nhấp + đơn theo từng link từ Shopee Affiliate (7–14 ngày), và điền tên/giá vào links.json để chọn món khớp chủ đề.
+
+## Thứ Hai 21/12/2026
+
+### Số liệu (Windsor facebook_organic, page Shopee Collect, 14–21/12, toàn bộ tự nhiên)
+| Bài (giờ VN) | Dạng | Người xem | Tương tác | Nhấp link |
+|---|---|---|---|---|
+| 14/12 19h59 | Trend (có link) | 10 | 0 | 0 |
+| 16/12 19h49 | Content cột (có link) | 4 | 0 | 0 |
+| 19/12 19h47 | Mẹo vặt (có link) | 4 | 0 | 0 |
+| 16/12 07h45 | Bài ngắn, không link | 5 | 1 | 0 |
+| 16/12 19h12 | Bài ngắn, không link | 6 | 1 | 0 |
+| 19/12 11h05 | Bài ngắn "Meri chịt mợt", không link | 230 | 10 (10 chia sẻ) | 0 |
+
+- Cả trang: người xem/ngày 645 (14/12) → 305 → 614 → 117 → 369 → 133 → 42 (20/12); người theo dõi đứng ở 25. Không có lượt nhấp link nào ghi nhận ở bài nào.
+- Đối chiếu tuần trước: bài tự động có link vẫn chỉ 4–12 người xem; bài ngắn không link, đăng buổi sáng/trưa, có bài lên 230 người xem và 10 chia sẻ. Mẫu rất nhỏ, chưa kết luận chắc, nhưng xu hướng "bài có link ở giờ 19h45 gần như không được phân phối" lặp lại 3 tuần.
+- Chưa có số đơn hàng Shopee Affiliate.
+
+### Tham khảo (thông tin công khai)
+- VietNamNet (22/10/2025): Meta và Shopee ra mắt tính năng gắn thẻ sản phẩm Shopee trực tiếp vào bài viết và Reels cho người tham gia Shopee Affiliate, tại Việt Nam có áp dụng; bài không nêu điều kiện hay giới hạn số thẻ. https://vietnamnet.vn/en/shopee-and-meta-launch-affiliate-tools-for-vietnamese-creators-2455262.html
+- Cuối năm 2026 trước đó: Võ Thanh Huy (28 tuổi) làm video phối đồ ngắn mỗi ngày, tự kể thu nhập 20–30 triệu/tháng; ngược lại có người làm 3 tháng chỉ được khoảng 300–400 nghìn/tháng (xem mục 14/12). Thành công đến từ nội dung bám sát một mảng nhỏ, không phải từ số bài đăng.
+- Các kênh săn deal (Nghiện Săn Deal…) đăng dày với giá trước/sau cụ thể – điểm khác page mình: bài của họ có giá thật, bài mình chưa có tên/giá món hàng.
+
+### Gợi ý thử ngay
+1. **Đổi giờ đăng thử 1 tuần**: đăng 11h–12h trưa thay vì 19h45 (bài 230 người xem đăng 11h05). Đổi giờ chạy của tác vụ hoặc hẹn giờ qua Windsor.
+2. **Tách bài tương tác và bài link**: ngày chẵn đăng bài ngắn/câu cột không link (để kéo tiếp cận), ngày lẻ mới gắn link; so người xem và lượt nhấp sau 7 ngày.
+3. **Thử gắn thẻ sản phẩm Shopee (Affiliate Partnerships)** ở bài/Reels thay cho dán link trong chữ; anh Hùng kiểm tra trong Shopee Affiliate/Meta xem tài khoản đã đủ điều kiện chưa.
+4. **Điền tên + giá thật vào links.json** (7 link hiện đều để trống) để bài nêu đúng món và giá, giống các kênh săn deal.
+5. **Làm 1 Reels ngắn 15–30 giây/tuần** (mẹo vặt hoặc câu cột) – Reels tháng 12 của page trước đó đạt 95 người xem, cao hơn hẳn bài ảnh.
+6. Gửi số lượt nhấp + đơn theo từng link từ Shopee Affiliate để đối chiếu.
