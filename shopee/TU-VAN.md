@@ -48,7 +48,7 @@
 
 ### Tham khảo (thông tin công khai)
 - VietNamNet (22/10/2025): Meta và Shopee ra mắt tính năng gắn thẻ sản phẩm Shopee trực tiếp vào bài viết và Reels cho người tham gia Shopee Affiliate, tại Việt Nam có áp dụng; bài không nêu điều kiện hay giới hạn số thẻ. https://vietnamnet.vn/en/shopee-and-meta-launch-affiliate-tools-for-vietnamese-creators-2455262.html
-- Cuối năm 2026 trước đó: Võ Thanh Huy (28 tuổi) làm video phối đồ ngắn mỗi ngày, tự kể thu nhập 20–30 triệu/tháng; ngược lại có người làm 3 tháng chỉ được khoảng 300–400 nghìn/tháng (xem mục 14/12). Thành công đến từ nội dung bám sát một mảng nhỏ, không phải từ số bài đăng.
+- Thanh Niên (31/07/2026): Võ Thanh Huy (28 tuổi) làm video phối đồ ngắn mỗi ngày, tự kể thu nhập 20–30 triệu/tháng; ngược lại có người làm 3 tháng chỉ được khoảng 300–400 nghìn/tháng (xem mục 14/12). Thành công đến từ nội dung bám sát một mảng nhỏ, không phải từ số bài đăng.
 - Các kênh săn deal (Nghiện Săn Deal…) đăng dày với giá trước/sau cụ thể – điểm khác page mình: bài của họ có giá thật, bài mình chưa có tên/giá món hàng.
 
 ### Gợi ý thử ngay
