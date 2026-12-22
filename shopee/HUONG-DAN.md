@@ -86,3 +86,9 @@ Tác vụ tự động đọc file này mỗi lần chạy. Muốn đổi cách 
 - Người trong ảnh: chỉ nhóm bạn/gia đình mặc đồ đi chơi bình thường, chụp từ xa hoặc dáng lưng, lành mạnh. **Không** ảnh bikini/gợi cảm, không cận thân người, không người nổi tiếng.
 - Lưu ảnh nhận được vào `shopee/backgrounds/`, ghép chữ bằng script, mở ảnh kiểm tra. Nếu Gemini báo throttling/lỗi (đã gặp ngày 12/12, có thể do key chưa có hạn mức tạo ảnh) thì **thử tối đa 2 lần rồi bỏ**, dùng nền trong `shopee/backgrounds/` (vd `he-bien-ve.jpg`) hoặc gradient. Không để việc tạo ảnh làm lỡ bài.
 - Ghi vào cuối tin nhắn báo cáo: ảnh do Gemini hay nền có sẵn.
+
+## Bình luận dạo mẫu (anh Hùng yêu cầu 22/12/2026)
+- Cuối mỗi lần chạy, trong tin nhắn báo cáo cho anh Hùng, thêm mục **"Bình luận dạo hôm nay"**: 5–10 câu bình luận mẫu để anh tự chép và bình luận **bằng tay** vào bài của các page cùng mảng (săn sale, mẹo vặt, lifestyle, hài).
+- Mỗi câu 1–2 câu ngắn, giọng hài tử tế, có nội dung thật (câu đùa, mẹo nhỏ, cảm nhận), phù hợp chủ đề bài hôm nay/xu hướng trong ngày. Đa dạng, không lặp câu của các ngày trước.
+- **Không** có link, không quảng cáo, không nhắc mã giảm giá, không rủ vào page, không bình luận tiêu cực/chính trị/tranh cãi. Không tự động hoá việc bình luận (dễ bị Facebook coi là spam).
+- Không cần lưu vào kho; chỉ viết trong tin nhắn báo cáo.
