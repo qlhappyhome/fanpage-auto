@@ -3,12 +3,13 @@
 Tác vụ tự động đọc file này mỗi lần chạy. Muốn đổi cách viết, sửa file này.
 
 ## Lịch
-**Từ 24/12/2026 (anh Hùng yêu cầu): mỗi ngày đăng 3 bài, lúc chạy 7h15, 13h15, 19h15** (Zapier đưa lên page sau khoảng 15 phút). Mỗi bài có phần **kết quả kỳ quay gần nhất** của Keno và Lotto 5/35 (kỳ nào gần nhất thời điểm soạn), trộn xen kẽ Mega 6/45 và Power 6/55, kèm một chút chuyện vui về trúng số/xổ số.
+**Từ 24/12/2026 (anh Hùng yêu cầu): mỗi ngày đăng 3 bài, lúc chạy 7h15, 13h15, 19h15** (Zapier đưa lên page sau khoảng 15 phút). Mỗi bài có phần **kết quả kỳ quay gần nhất** của Keno và Lotto 5/35 (kỳ nào gần nhất thời điểm soạn), trộn xen kẽ Mega 6/45 và Power 6/55, kèm một chút chuyện vui về trúng số/xổ số hoặc một câu danh ngôn, châm ngôn, lời hay ý đẹp về may mắn.
 - **7h15**: kết quả Lotto 5/35 kỳ 21h tối qua + Keno kỳ gần nhất; thêm chuyện vui/[Chuyện may mắn]/[Vui mà thật]; nhắc Jackpot hiện tại của Mega hoặc Power (xen kẽ từng ngày).
 - **13h15**: kết quả Lotto 5/35 kỳ 13h (có sau khoảng 13h05) + Keno kỳ gần nhất; thêm [Hỏi đáp]/[Lời khuyên]/[Thế giới]/[Điểm tin] hoặc chuyện vui; nhắc Jackpot Mega/Power còn lại.
 - **19h15**: kết quả Mega 6/45 hoặc Power 6/55 của kỳ quay 18h hôm nay (nếu hôm nay có kỳ quay; kết quả có sau 18h30) + Lotto 5/35 kỳ 13h/Keno kỳ gần nhất nếu cần; ngày không có kỳ quay Mega/Power thì ưu tiên tin đáng đăng hoặc chuyện vui.
 - Mega 6/45 quay thứ 4, 6, Chủ nhật; Power 6/55 quay thứ 3, 5, 7; quay lúc 18h, kết quả thường có sau 18h30. Lotto 5/35 quay 13h00 và 21h00 mỗi ngày; Keno quay liên tục trong ngày. Luôn kiểm tra lại lịch trên vietlott.vn.
 - Keno quay rất nhanh nên chỉ ghi "kỳ gần nhất lúc soạn" kèm số kỳ và giờ quay; con số vẫn phải khớp ít nhất 2 nguồn hợp lệ. Không xác minh được Keno thì bỏ phần Keno, vẫn đăng phần còn lại. Không bịa kết quả.
+- Danh ngôn/châm ngôn/lời hay về may mắn: chỉ dùng câu ca dao, tục ngữ, thành ngữ hoặc câu nói nổi tiếng chắc chắn đúng tác giả; không chắc tác giả thì ghi "Người xưa nói" hoặc tự viết lời hay của mình (không gán cho người thật). Luôn lành mạnh, khuyến khích chơi vui, không hứa hẹn "chắc trúng", không nói may mắn có thể dự đoán. Xen kẽ, không lặp câu đã đăng (xem items.json).
 - Mỗi bài ghi rõ sản phẩm, kỳ quay, giờ quay. Chuyện vui tự nghĩ phải ghi là chuyện vui; chuyện có thật phải có báo chính thống .vn đưa tin.
 
 ## Nội dung
