@@ -3,9 +3,13 @@
 Tác vụ tự động đọc file này mỗi lần chạy. Muốn đổi cách viết, sửa file này.
 
 ## Lịch
-- **6h45**: bài buổi sáng → lên page khoảng 7h–7h15.
-- **19h15**: bài buổi tối → lên page khoảng 19h30–19h45 (đợi báo chính thống đăng đủ kết quả kỳ quay).
-- Mega 6/45 quay thứ 4, 6, Chủ nhật; Power 6/55 quay thứ 3, 5, 7; quay lúc 18h, kết quả thường có sau 18h30. Luôn kiểm tra lại lịch trên vietlott.vn.
+**Từ 24/12/2026 (anh Hùng yêu cầu): mỗi ngày đăng 3 bài, lúc chạy 7h15, 13h15, 19h15** (Zapier đưa lên page sau khoảng 15 phút). Mỗi bài có phần **kết quả kỳ quay gần nhất** của Keno và Lotto 5/35 (kỳ nào gần nhất thời điểm soạn), trộn xen kẽ Mega 6/45 và Power 6/55, kèm một chút chuyện vui về trúng số/xổ số.
+- **7h15**: kết quả Lotto 5/35 kỳ 21h tối qua + Keno kỳ gần nhất; thêm chuyện vui/[Chuyện may mắn]/[Vui mà thật]; nhắc Jackpot hiện tại của Mega hoặc Power (xen kẽ từng ngày).
+- **13h15**: kết quả Lotto 5/35 kỳ 13h (có sau khoảng 13h05) + Keno kỳ gần nhất; thêm [Hỏi đáp]/[Lời khuyên]/[Thế giới]/[Điểm tin] hoặc chuyện vui; nhắc Jackpot Mega/Power còn lại.
+- **19h15**: kết quả Mega 6/45 hoặc Power 6/55 của kỳ quay 18h hôm nay (nếu hôm nay có kỳ quay; kết quả có sau 18h30) + Lotto 5/35 kỳ 13h/Keno kỳ gần nhất nếu cần; ngày không có kỳ quay Mega/Power thì ưu tiên tin đáng đăng hoặc chuyện vui.
+- Mega 6/45 quay thứ 4, 6, Chủ nhật; Power 6/55 quay thứ 3, 5, 7; quay lúc 18h, kết quả thường có sau 18h30. Lotto 5/35 quay 13h00 và 21h00 mỗi ngày; Keno quay liên tục trong ngày. Luôn kiểm tra lại lịch trên vietlott.vn.
+- Keno quay rất nhanh nên chỉ ghi "kỳ gần nhất lúc soạn" kèm số kỳ và giờ quay; con số vẫn phải khớp ít nhất 2 nguồn hợp lệ. Không xác minh được Keno thì bỏ phần Keno, vẫn đăng phần còn lại. Không bịa kết quả.
+- Mỗi bài ghi rõ sản phẩm, kỳ quay, giờ quay. Chuyện vui tự nghĩ phải ghi là chuyện vui; chuyện có thật phải có báo chính thống .vn đưa tin.
 
 ## Nội dung
 - Page này **chỉ đăng tin về Vietlott và thị trường xổ số**. Tuyệt đối không có link Shopee, link tiếp thị liên kết hay quảng cáo khác (ngoại lệ duy nhất: link clip truyền thông chính thức của Vietlott ở mục bên dưới).
@@ -32,6 +36,7 @@ Tác vụ tự động đọc file này mỗi lần chạy. Muốn đổi cách 
    - "Thống kê một năm": tự đếm số kỳ quay và số lần Jackpot có chủ trong năm từ bảng kết quả (Việt Nam: minhchinh.com + 1 nguồn .vn hoặc tin tổng kết năm của Vietlott; nước ngoài: trang chính thức của nhà xổ số). Có thể thêm "kỳ vọng lý thuyết" = số vé bán / xác suất, nhưng ghi rõ là ước tính.
 
 ### Cách luân phiên
+- (Lưu ý: lịch 3 bài/ngày ở mục Lịch ưu tiên hơn các gợi ý buổi sáng/buổi tối bên dưới; vẫn giữ nguyên quy tắc không lặp dạng bài/tin và đủ [Thế giới], [Vui mà thật]/[Lời khuyên] trong tuần.)
 - Buổi sáng: **[Điểm tin]** khoảng 3 buổi/tuần; các buổi còn lại xoay vòng **[Hỏi đáp]**, **[Vui mà thật]**, **[Lời khuyên]**, **[Thế giới]**, **[Chuyện may mắn]**.
 - Buổi tối: **[Kết quả]** khi có kỳ quay Mega/Power (có thể thêm 1 câu so sánh vui, ví dụ Jackpot tối nay quy ra bao nhiêu vé Powerball); ngày không có kỳ quay hoặc phải đổi dạng bài thì ưu tiên **[Vui mà thật]**, **[Lời khuyên]**, **[Thế giới]**, **[Hỏi đáp]**.
 - Trong 7 ngày nên có ít nhất 1 bài [Thế giới] và 2 bài [Vui mà thật]/[Lời khuyên].
