@@ -58,3 +58,21 @@
 4. **Điền tên + giá thật vào links.json** (7 link hiện đều để trống) để bài nêu đúng món và giá, giống các kênh săn deal.
 5. **Làm 1 Reels ngắn 15–30 giây/tuần** (mẹo vặt hoặc câu cột) – Reels tháng 12 của page trước đó đạt 95 người xem, cao hơn hẳn bài ảnh.
 6. Gửi số lượt nhấp + đơn theo từng link từ Shopee Affiliate để đối chiếu.
+
+## Thứ Hai 28/12/2026
+
+### Số liệu
+- **Không lấy được số liệu 7 ngày tuần này**: Windsor báo tạm dừng đọc dữ liệu vì tài khoản Free chỉ cho 1 trang kết nối, mà đang nối 2 trang (Shopee Collect + Vietlott Bình Dương). Cách xử lý: nâng gói Basic hoặc ngắt 1 trang trong Windsor (anh Hùng quyết định), sau đó chờ ~1 phút.
+- Anh Hùng cho em xin số từ Shopee Affiliate (lượt nhấp, đơn hàng theo từng link) để đối chiếu với `items.json` (mỗi bài đã ghi `dang_bai`, `link`, `gio_dang`). Tuần trước: 0 lượt nhấp ghi nhận.
+
+### Tham khảo (thông tin công khai, chỉ là gợi ý chung, không phải số liệu riêng của page)
+- Blog LazAffiliates (07/06/2024, bài của sàn nên mang tính quảng bá) gợi ý khung giờ 7h–8h30, 11h–13h, 19h–22h; nhắc nên đính link ở bài hoặc bình luận. https://www.lazada.vn/blog/khung-gio-vang-de-chia-se-link-tiep-thi-lien-ket-hieu-qua/
+- FPT Shop hướng dẫn gắn link Shopee Affiliate: viết đoạn dẫn có giá trị trước (trải nghiệm, so sánh ngắn, mẹo), link ở cuối bài, xen kẽ bài hữu ích với bài có link, không chèn link dày đặc. https://fptshop.com.vn/tin-tuc/thu-thuat/cach-gan-link-affiliate-shopee-tren-facebook-205382
+- Chưa tìm được số liệu công khai đáng tin về page đối thủ cụ thể tuần này (kết quả tìm chủ yếu là bài hướng dẫn của sàn) – không suy diễn.
+
+### Gợi ý thử ngay
+1. **Chạy thử giờ trưa 11h–12h** trong 1 tuần (bài ngắn 230 người xem tuần trước đăng 11h05): so với bài 19h45.
+2. **Xen kẽ bài có link và không link** (ví dụ 2 bài không link : 1 bài có link) để giữ tiếp cận; đối chiếu người xem giữa hai nhóm.
+3. **Điền tên + giá thật vào `links.json`** (cả 7 link còn trống) để bài nêu đúng món, theo gợi ý FPT Shop: đoạn dẫn có giá trị rồi mới tới link.
+4. **Xử lý Windsor** (nâng gói hoặc chỉ nối 1 trang) để thứ Hai sau lấy được số liệu tự động.
+5. **Bám trend cuối năm**: bài Recap 2026 / Vision Board 2027 hôm nay – thử thêm 1 bài "Exit Song 2026" hỏi bình luận để đo tương tác.
